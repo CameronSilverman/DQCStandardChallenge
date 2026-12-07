@@ -1,0 +1,97 @@
+figure,panel,time,shots,measured,sigma_shot,eps_trotter,two_qubit_gates,g2,lambda_p,lambda_p_error,kappa,attenuation,eps_device,bar_low,bar_high,exact,exact_inside_full_bar,exact_inside_shot_trotter_bar
+fig1_stage1.png,"Local Aer simulator, order 1, 600 shots",0.25,600,0.78556,0.00924,0.01704,11,1.83333,0.0056,0.0,1.22593,0.9794,0.01692,0.75003,0.83799,0.80488,True,True
+fig1_stage1.png,"Local Aer simulator, order 1, 600 shots",0.5,600,0.47361,0.01292,0.03956,22,3.66667,0.0056,0.0,1.22593,0.96715,0.01697,0.40821,0.55598,0.5154,True,True
+fig1_stage1.png,"Local Aer simulator, order 1, 600 shots",0.75,600,0.41361,0.01189,0.03743,33,5.5,0.0056,0.0,1.22593,0.95505,0.02059,0.35241,0.4954,0.47477,True,True
+fig1_stage1.png,"Local Aer simulator, order 1, 600 shots",1.0,600,0.50556,0.01062,0.02901,44,7.33333,0.0056,0.0,1.22593,0.9431,0.03178,0.45531,0.58758,0.54499,True,True
+fig1_stage1.png,"Local Aer simulator, order 1, 600 shots",1.25,600,0.47194,0.01128,0.03243,55,9.16667,0.0056,0.0,1.22593,0.93131,0.03647,0.41696,0.5634,0.52852,True,False
+fig1_stage1.png,"Local Aer simulator, order 1, 600 shots",1.5,600,0.4275,0.012,0.03522,66,11.0,0.0056,0.0,1.22593,0.91966,0.03944,0.36827,0.52617,0.50368,True,False
+fig1_stage1.png,"Local Aer simulator, order 1, 600 shots",1.75,600,0.45611,0.01172,0.03192,77,12.83333,0.0056,0.0,1.22593,0.90816,0.0485,0.40074,0.55998,0.52701,True,False
+fig1_stage1.png,"Local Aer simulator, order 1, 600 shots",2.0,600,0.43222,0.01164,0.03206,88,14.66667,0.0056,0.0,1.22593,0.8968,0.05242,0.37688,0.53998,0.52778,True,False
+fig1_stage1.png,"Local Aer simulator, order 1, 600 shots",2.25,600,0.41278,0.01202,0.03415,99,16.5,0.0056,0.0,1.22593,0.88558,0.05644,0.35459,0.5274,0.51212,True,False
+fig1_stage1.png,"Local Aer simulator, order 1, 600 shots",2.5,600,0.42111,0.01153,0.03277,110,18.33333,0.0056,0.0,1.22593,0.87451,0.06374,0.36529,0.54067,0.52187,True,False
+fig1_stage1.png,"Local Aer simulator, order 1, 600 shots",2.75,600,0.44917,0.01103,0.03217,121,20.16667,0.0056,0.0,1.22593,0.86357,0.07445,0.39495,0.57783,0.52646,True,False
+fig1_stage1.png,"Local Aer simulator, order 1, 600 shots",3.0,600,0.42389,0.01267,0.03358,132,22.0,0.0056,0.0,1.22593,0.85277,0.07756,0.36497,0.56037,0.51613,True,False
+fig1_stage1.png,"Local Aer simulator, order 3, 166 shots",0.25,166,0.749,0.01845,0.0007,33,5.5,0.0056,0.0,1.22593,0.95505,0.03699,0.71141,0.82358,0.80488,True,False
+fig1_stage1.png,"Local Aer simulator, order 3, 166 shots",0.5,166,0.4488,0.02223,0.00143,66,11.0,0.0056,0.0,1.22593,0.91966,0.04309,0.4029,0.53778,0.5154,True,False
+fig1_stage1.png,"Local Aer simulator, order 3, 166 shots",0.75,166,0.43173,0.02132,0.00097,99,16.5,0.0056,0.0,1.22593,0.88558,0.06129,0.38812,0.53662,0.47477,True,True
+fig1_stage1.png,"Local Aer simulator, order 3, 166 shots",1.0,166,0.501,0.02134,0.00046,132,22.0,0.0056,0.0,1.22593,0.85277,0.09387,0.45786,0.63801,0.54499,True,False
+fig1_stage1.png,"Local Aer simulator, order 3, 166 shots",1.25,166,0.43876,0.02046,0.00072,165,27.5,0.0056,0.0,1.22593,0.82117,0.10446,0.39713,0.58484,0.52852,True,False
+fig1_stage1.png,"Local Aer simulator, order 3, 166 shots",1.5,166,0.43876,0.02189,0.00086,198,33.0,0.0056,0.0,1.22593,0.79074,0.1277,0.39411,0.6111,0.50368,True,False
+fig1_stage1.png,"Local Aer simulator, order 3, 166 shots",1.75,166,0.42269,0.02168,0.00067,231,38.5,0.0056,0.0,1.22593,0.76144,0.14601,0.37867,0.61272,0.52701,True,False
+fig1_stage1.png,"Local Aer simulator, order 3, 166 shots",2.0,166,0.38956,0.02334,0.00069,264,44.0,0.0056,0.0,1.22593,0.73323,0.15872,0.34219,0.59565,0.52778,True,False
+fig1_stage1.png,"Local Aer simulator, order 3, 166 shots",2.25,166,0.30522,0.0233,0.0008,297,49.5,0.0056,0.0,1.22593,0.70606,0.14647,0.25782,0.49909,0.51212,False,False
+fig1_stage1.png,"Local Aer simulator, order 3, 166 shots",2.5,166,0.29317,0.02248,0.00072,330,55.0,0.0056,0.0,1.22593,0.67989,0.1592,0.24749,0.49805,0.52187,False,False
+fig1_stage1.png,"Local Aer simulator, order 3, 166 shots",2.75,166,0.3243,0.02275,0.00069,363,60.5,0.0056,0.0,1.22593,0.6547,0.19504,0.27809,0.56554,0.52646,True,False
+fig1_stage1.png,"Local Aer simulator, order 3, 166 shots",3.0,166,0.34438,0.0243,0.00077,396,66.0,0.0056,0.0,1.22593,0.63044,0.23036,0.295,0.62411,0.51613,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",0.25,500,0.75867,0.01138,0.01704,11,1.83333,0.01854,0.00094,1.22593,0.94932,0.04172,0.71886,0.84019,0.80488,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",0.5,500,0.47833,0.01473,0.03956,22,3.66667,0.01854,0.00094,1.22593,0.90866,0.05104,0.40931,0.59839,0.5154,True,True
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",0.75,500,0.369,0.01339,0.03743,33,5.5,0.01854,0.00094,1.22593,0.86975,0.05927,0.30479,0.49248,0.47477,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",1.0,500,0.424,0.01239,0.02901,44,7.33333,0.01854,0.00094,1.22593,0.8325,0.0903,0.37022,0.56808,0.54499,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",1.25,500,0.40667,0.01296,0.03243,55,9.16667,0.01854,0.00094,1.22593,0.79684,0.11029,0.34831,0.57531,0.52852,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",1.5,500,0.35467,0.01342,0.03522,66,11.0,0.01854,0.00094,1.22593,0.76271,0.11869,0.2926,0.53542,0.50368,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",1.75,500,0.368,0.01378,0.03192,77,12.83333,0.01854,0.00094,1.22593,0.73005,0.14627,0.30851,0.57376,0.52701,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",2.0,500,0.34367,0.01352,0.03206,88,14.66667,0.01854,0.00094,1.22593,0.69878,0.1598,0.28457,0.56256,0.52778,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",2.25,500,0.32233,0.01348,0.03415,99,16.5,0.01854,0.00094,1.22593,0.66885,0.17294,0.26122,0.55638,0.51212,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",2.5,500,0.326,0.01186,0.03277,110,18.33333,0.01854,0.00094,1.22593,0.6402,0.19654,0.26952,0.57903,0.52187,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",2.75,500,0.28867,0.0132,0.03217,121,20.16667,0.01854,0.00094,1.22593,0.61278,0.19908,0.23011,0.54631,0.52646,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",3.0,500,0.261,0.01349,0.03358,132,22.0,0.01854,0.00094,1.22593,0.58654,0.203,0.20044,0.52456,0.51613,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 3, 500 shots",0.25,500,0.729,0.01137,0.0007,33,5.5,0.01854,0.00094,1.22593,0.86975,0.11258,0.70556,0.86502,0.80488,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 3, 500 shots",0.5,500,0.42767,0.01372,0.00143,66,11.0,0.01854,0.00094,1.22593,0.76271,0.14159,0.39879,0.59813,0.5154,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 3, 500 shots",0.75,500,0.32467,0.01304,0.00097,99,16.5,0.01854,0.00094,1.22593,0.66885,0.17365,0.29763,0.52536,0.47477,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 3, 500 shots",1.0,500,0.34567,0.01292,0.00046,132,22.0,0.01854,0.00094,1.22593,0.58654,0.26187,0.31937,0.63384,0.54499,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 3, 500 shots",1.25,500,0.312,0.01358,0.00072,165,27.5,0.01854,0.00094,1.22593,0.51436,0.32022,0.28413,0.66009,0.52852,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 3, 500 shots",1.5,500,0.21833,0.0137,0.00086,198,33.0,0.01854,0.00094,1.22593,0.45106,0.29905,0.19008,0.54564,0.50368,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 3, 500 shots",1.75,500,0.19833,0.01323,0.00067,231,38.5,0.01854,0.00094,1.22593,0.39555,0.34352,0.1712,0.56899,0.52701,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 3, 500 shots",2.0,500,0.17367,0.01279,0.00069,264,44.0,0.01854,0.00094,1.22593,0.34687,0.37517,0.14739,0.57512,0.52778,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 3, 500 shots",2.25,500,0.177,0.01375,0.0008,297,49.5,0.01854,0.00094,1.22593,0.30419,0.46777,0.14871,0.67306,0.51212,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 3, 500 shots",2.5,500,0.14033,0.01371,0.00072,330,55.0,0.01854,0.00094,1.22593,0.26675,0.46113,0.1122,0.6296,0.52187,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 3, 500 shots",2.75,500,0.13967,0.01319,0.00069,363,60.5,0.01854,0.00094,1.22593,0.23392,0.54376,0.1126,0.7105,0.52646,True,False
+fig1_stage1.png,"IonQ simulator (Forte 1 noise model), order 3, 500 shots",3.0,500,0.124,0.01318,0.00077,396,66.0,0.01854,0.00094,1.22593,0.20514,0.58264,0.09686,0.73379,0.51613,True,False
+fig2_stage2.png,"Local Aer simulator, order 1, 600 shots",0.25,600,0.31833,0.01448,0.02372,33,5.5,0.0056,0.0,1.22593,0.95505,0.01635,0.26565,0.38736,0.28874,True,True
+fig2_stage2.png,"Local Aer simulator, order 1, 600 shots",0.5,600,-0.38611,0.01077,0.16427,66,11.0,0.0056,0.0,1.22593,0.91966,0.03561,-0.60754,-0.20029,-0.32326,True,True
+fig2_stage2.png,"Local Aer simulator, order 1, 600 shots",0.75,600,-0.03833,0.01369,0.20071,99,16.5,0.0056,0.0,1.22593,0.88558,0.00849,-0.2749,0.18975,0.06151,True,True
+fig2_stage2.png,"Local Aer simulator, order 1, 600 shots",1.0,600,0.23833,0.01312,0.18992,132,22.0,0.0056,0.0,1.22593,0.85277,0.04568,0.02218,0.50017,0.16082,True,True
+fig2_stage2.png,"Local Aer simulator, order 1, 600 shots",1.25,600,-0.02556,0.01361,0.14319,165,27.5,0.0056,0.0,1.22593,0.82117,0.01149,-0.20745,0.15634,-0.11146,True,True
+fig2_stage2.png,"Local Aer simulator, order 1, 600 shots",1.5,600,-0.14639,0.01408,0.22062,198,33.0,0.0056,0.0,1.22593,0.79074,0.04619,-0.44137,0.1024,-0.04887,True,True
+fig2_stage2.png,"Local Aer simulator, order 1, 600 shots",1.75,600,0.03833,0.01309,0.105,231,38.5,0.0056,0.0,1.22593,0.76144,0.02021,-0.09284,0.18972,0.08583,True,True
+fig2_stage2.png,"Local Aer simulator, order 1, 600 shots",2.0,600,0.07444,0.01397,0.09161,264,44.0,0.0056,0.0,1.22593,0.73323,0.03725,-0.0451,0.23124,-0.00352,True,True
+fig2_stage2.png,"Local Aer simulator, order 1, 600 shots",2.25,600,-0.08833,0.01413,0.07119,297,49.5,0.0056,0.0,1.22593,0.70606,0.04854,-0.23633,0.01112,-0.05913,True,True
+fig2_stage2.png,"Local Aer simulator, order 1, 600 shots",2.5,600,-0.08389,0.01328,0.09932,330,55.0,0.0056,0.0,1.22593,0.67989,0.052,-0.26177,0.04199,-0.01941,True,True
+fig2_stage2.png,"Local Aer simulator, order 1, 600 shots",2.75,600,0.01611,0.01272,0.20141,363,60.5,0.0056,0.0,1.22593,0.6547,0.02192,-0.23267,0.26489,-0.10076,True,True
+fig2_stage2.png,"Local Aer simulator, order 1, 600 shots",3.0,600,0.00583,0.01308,0.27668,396,66.0,0.0056,0.0,1.22593,0.63044,0.01875,-0.31575,0.32742,-0.24529,True,True
+fig2_stage2.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",0.25,500,0.25033,0.01614,0.02372,33,5.5,0.01854,0.00094,1.22593,0.86975,0.04233,0.19432,0.34867,0.28874,True,True
+fig2_stage2.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",0.5,500,-0.32833,0.01321,0.16427,66,11.0,0.01854,0.00094,1.22593,0.76271,0.11037,-0.62941,-0.13763,-0.32326,True,True
+fig2_stage2.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",0.75,500,-0.07733,0.01347,0.20071,99,16.5,0.01854,0.00094,1.22593,0.66885,0.05163,-0.35661,0.15032,0.06151,True,True
+fig2_stage2.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",1.0,500,0.20033,0.01356,0.18992,132,22.0,0.01854,0.00094,1.22593,0.58654,0.16034,-0.01671,0.57772,0.16082,True,True
+fig2_stage2.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",1.25,500,-0.01367,0.01352,0.14319,165,27.5,0.01854,0.00094,1.22593,0.51436,0.03843,-0.22233,0.19499,-0.11146,True,True
+fig2_stage2.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",1.5,500,-0.08867,0.01452,0.22062,198,33.0,0.01854,0.00094,1.22593,0.45106,0.14324,-0.48156,0.16099,-0.04887,True,True
+fig2_stage2.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",1.75,500,0.014,0.01332,0.105,231,38.5,0.01854,0.00094,1.22593,0.39555,0.06209,-0.17971,0.20771,0.08583,True,True
+fig2_stage2.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",2.0,500,0.025,0.01258,0.09161,264,44.0,0.01854,0.00094,1.22593,0.34687,0.09445,-0.18622,0.23622,-0.00352,True,True
+fig2_stage2.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",2.25,500,-0.02067,0.01301,0.07119,297,49.5,0.01854,0.00094,1.22593,0.30419,0.10679,-0.22467,0.18334,-0.05913,True,True
+fig2_stage2.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",2.5,500,-0.02433,0.01292,0.09932,330,55.0,0.01854,0.00094,1.22593,0.26675,0.13794,-0.28744,0.23877,-0.01941,True,True
+fig2_stage2.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",2.75,500,0.00833,0.01376,0.20141,363,60.5,0.01854,0.00094,1.22593,0.23392,0.11739,-0.33799,0.35465,-0.10076,True,True
+fig2_stage2.png,"IonQ simulator (Forte 1 noise model), order 1, 500 shots",3.0,500,0.02267,0.01313,0.27668,396,66.0,0.01854,0.00094,1.22593,0.20514,0.18959,-0.46987,0.5152,-0.24529,True,True
+fig3_stage3_3x3.png,"Local Aer simulator, order 1, 1,500 shots",0.25,1500,0.69867,0.00827,0.02262,12,2.66667,0.0056,0.0,1.38717,0.97147,0.02101,0.6595,0.75884,0.73037,True,True
+fig3_stage3_3x3.png,"Local Aer simulator, order 1, 1,500 shots",0.5,1500,0.33926,0.00993,0.02973,24,5.33333,0.0056,0.0,1.38717,0.95155,0.01829,0.28967,0.40713,0.38467,True,True
+fig3_stage3_3x3.png,"Local Aer simulator, order 1, 1,500 shots",0.75,1500,0.29941,0.00857,0.02449,36,8.0,0.0056,0.0,1.38717,0.93204,0.02308,0.25778,0.36412,0.31825,True,True
+fig3_stage3_3x3.png,"Local Aer simulator, order 1, 1,500 shots",1.0,1500,0.29111,0.00862,0.03129,48,10.66667,0.0056,0.0,1.38717,0.91293,0.02941,0.24258,0.36905,0.35749,True,False
+fig3_stage3_3x3.png,"Local Aer simulator, order 1, 1,500 shots",1.25,1500,0.34237,0.00916,0.04294,60,13.33333,0.0056,0.0,1.38717,0.89422,0.04267,0.2811,0.44631,0.411,True,False
+fig3_stage3_3x3.png,"Local Aer simulator, order 1, 1,500 shots",1.5,1500,0.39926,0.01085,0.05072,72,16.0,0.0056,0.0,1.38717,0.87588,0.05965,0.32683,0.53134,0.5112,True,False
+fig3_stage3_3x3.png,"Local Aer simulator, order 3, 1,500 shots",0.25,1500,0.69156,0.00841,0.00121,36,8.0,0.0056,0.0,1.38717,0.93204,0.05165,0.67353,0.76124,0.73037,True,False
+fig3_stage3_3x3.png,"Local Aer simulator, order 3, 1,500 shots",0.5,1500,0.35867,0.00974,0.0027,72,16.0,0.0056,0.0,1.38717,0.87588,0.05359,0.33647,0.43445,0.38467,True,False
+fig3_stage3_3x3.png,"Local Aer simulator, order 3, 1,500 shots",0.75,1500,0.27407,0.00831,0.00155,108,24.0,0.0056,0.0,1.38717,0.82311,0.06247,0.25592,0.3547,0.31825,True,False
+fig3_stage3_3x3.png,"Local Aer simulator, order 3, 1,500 shots",1.0,1500,0.27778,0.00834,0.00023,144,32.0,0.0056,0.0,1.38717,0.77351,0.08622,0.26087,0.3809,0.35749,True,False
+fig3_stage3_3x3.png,"Local Aer simulator, order 3, 1,500 shots",1.25,1500,0.29289,0.00892,0.00065,180,40.0,0.0056,0.0,1.38717,0.72691,0.11674,0.2744,0.42812,0.411,True,False
+fig3_stage3_3x3.png,"Local Aer simulator, order 3, 1,500 shots",1.5,1500,0.32696,0.01038,0.00148,216,48.0,0.0056,0.0,1.38717,0.68311,0.16131,0.30471,0.51052,0.5112,False,False
+fig4_stage3_4x4.png,"Local Aer simulator, order 1, 600 shots",0.25,600,0.66417,0.01013,0.02476,24,3.0,0.0056,0.0,1.38717,0.96895,0.02193,0.61914,0.73112,0.70253,True,True
+fig4_stage3_4x4.png,"Local Aer simulator, order 1, 600 shots",0.5,600,0.3175,0.01093,0.03124,48,6.0,0.0056,0.0,1.38717,0.94663,0.01913,0.2644,0.38973,0.35269,True,True
+fig4_stage3_4x4.png,"Local Aer simulator, order 1, 600 shots",0.75,600,0.26521,0.00954,0.03125,72,9.0,0.0056,0.0,1.38717,0.92483,0.02311,0.21488,0.33865,0.31946,True,False
+fig4_stage3_4x4.png,"Local Aer simulator, order 1, 600 shots",1.0,600,0.29563,0.00904,0.03816,96,12.0,0.0056,0.0,1.38717,0.90353,0.0335,0.23938,0.38537,0.36642,True,False
+fig4_stage3_4x4.png,"Local Aer simulator, order 1, 600 shots",1.25,600,0.28625,0.01116,0.04206,120,15.0,0.0056,0.0,1.38717,0.88271,0.041,0.22188,0.39162,0.37853,True,False
+fig4_stage3_4x4.png,"Local Aer simulator, order 1, 600 shots",1.5,600,0.30604,0.01074,0.04596,144,18.0,0.0056,0.0,1.38717,0.86238,0.05227,0.23859,0.42576,0.39702,True,False
+fig5_stage3_6x6_qpu.png,"IonQ Forte 1 QPU, order 3, 300 shots",0.25,300,0.58889,0.00936,0.00547,180,10.0,0.01293,0.00433,1.38717,0.78066,0.17071,0.56469,0.7838,,,
+fig5_stage3_6x6_qpu.png,"IonQ Forte 1 QPU, order 3, 300 shots",0.5,300,0.22685,0.01082,0.00547,360,20.0,0.01293,0.00433,1.38717,0.61448,0.1559,0.19974,0.40986,,,
+fig5_stage3_6x6_qpu.png,"IonQ Forte 1 QPU, order 3, 300 shots",0.75,300,0.20537,0.00944,0.00547,540,30.0,0.01293,0.00433,1.38717,0.48367,0.2394,0.18102,0.46912,,,
+fig5_stage3_6x6_qpu.png,"IonQ Forte 1 QPU, order 3, 300 shots",1.0,300,0.20796,0.01029,0.00547,720,40.0,0.01293,0.00433,1.38717,0.3807,0.37179,0.1819,0.60581,,,
+fig5_stage3_6x6_qpu.png,"IonQ Forte 1 QPU, order 3, 300 shots",1.25,300,0.18241,0.01061,0.00547,900,50.0,0.01293,0.00433,1.38717,0.29966,0.47591,0.15571,0.68502,,,
+fig5_stage3_6x6_qpu.png,"IonQ Forte 1 QPU, order 3, 300 shots",1.5,300,0.14259,0.0113,0.00547,1080,60.0,0.01293,0.00433,1.38717,0.23587,0.53518,0.11452,0.70585,,,
